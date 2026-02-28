@@ -1,0 +1,20 @@
+# Python
+env/
+.venv/
+__pycache__/
+*.pyc
+
+# Data files
+Data/raw/
+Data/procesos/
+dw.db
+etl_workshop.db
+
+# Notebook checkpoints
+notebooks/.ipynb_checkpoints/
+
+# Visualizations
+src/*.png
+
+# VS Code
+.vscode/
